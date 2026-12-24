@@ -3,31 +3,29 @@
        alt="Kamil Jan - AI Automation &amp; Implementation Engineer, Builder &amp; Operator">
 </p>
 
-Builder and operator in Reykjavík. I run two small Icelandic companies, MAS Group (auto parts,
-print, logistics) and Reykjawwwik (a web agency), and I write the software both of them run on.
+AI automation and implementation engineer in Reykjavík. I build AI systems around a real business
+process and train the people who will run them. AI coding agents write most of the code; I own the
+spec, the architecture, the review, the deployment and the support.
 
-Which also makes me the person who gets the phone call when something breaks at 4pm on a
-Tuesday. That is most of why the rest of this page is about gates and review rather than
-frameworks.
+**Start here:** [case studies](https://kamiljan.com/case-studies) · [CV](https://kamiljan.com/cv) · hello@kamiljan.com
 
-AI coding agents write most of the code. I own the spec, the architecture call, the review, the
-deploy, and the customer on the other end. Everything listed below is in daily commercial use.
+## Open code you can read
 
-## Public work
+| Repo | What it is |
+|:--|:--|
+| [coding-higher-mind](https://github.com/kamiljan11/coding-higher-mind) | Quality gates and reviewer agents that block a bad change from an AI coding agent before it ships. |
+| [claude-autoshutdown](https://github.com/kamiljan11/claude-autoshutdown) | Shuts Windows or Linux down only after every Claude Code session has really finished. |
+| [waiting-for-you](https://github.com/kamiljan11/waiting-for-you) | A side panel with every question Claude Code is waiting for you to answer. |
+| [articles-redactor](https://github.com/kamiljan11/articles-redactor) | Fact-checked how-to articles with Claude Code. A human publishes. |
+| [comfy-container](https://github.com/kamiljan11/comfy-container) | This portfolio: kamiljan.com. |
 
-Five repositories you can read. Each has its own README with the detail.
+## Write-ups of closed-source systems
 
-| Repo | Live | What it is |
-|:--|:--|:--|
-| [maskalkulator](https://github.com/kamiljan11/maskalkulator) | internal | MAS Group's B2B operations platform: pricing calculators driven by supplier price lists, a quote-to-order pipeline, partner CRM, generated contracts, commission tracking, and a client portal with scoped modules. |
-| [spirit-way-bloom](https://github.com/kamiljan11/spirit-way-bloom) | [reykjawwwik.is](https://reykjawwwik.is) | The platform that runs the agency end to end. A visitor is priced for their own market across ten countries, answers a questionnaire, books a call, signs a contract with per-country VAT, and becomes a billed client, without anyone re-typing their details into a second system. |
-| [mountain-car-rental](https://github.com/kamiljan11/mountain-car-rental) | internal | Fleet and booking manager for a car rental near Keflavík, replacing a rented SaaS that charged per booking. Vehicles by days on one resource calendar, so a car in the workshop cannot be double-booked from another tab. Contracts are generated from templates and signed by link. |
-| [mountaincar-is](https://github.com/kamiljan11/mountaincar-is) | [mountaincar.is](https://mountaincar.is) | Public site for that rental. Narrow on purpose: show the fleet, answer the questions that stop a booking, and deliver a server-validated enquiry by e-mail. Five runtime dependencies. |
-| [mas-garage](https://github.com/kamiljan11/mas-garage) | [garage.mountaincar.is](https://garage.mountaincar.is) | Landing page and installable web app for a garage in Reykjanesbær. Trilingual (English, Polish, Icelandic), one hand-written `index.html`, a service worker, no build step. |
-
-Most of my repositories are private, because they hold client and proprietary code. Longer
-write-ups, including the alternatives I rejected and what each system still does not do, are at
-[kamiljan.com/case-studies](https://kamiljan.com/case-studies).
+| Write-up | What it is |
+|:--|:--|
+| [mas-group](https://github.com/kamiljan11/mas-group) | B2B operations platform: price calculators, 13-stage quote-to-order pipeline, commissions. |
+| [flyt-marketplace](https://github.com/kamiljan11/flyt-marketplace) | Freight exchange and group-import marketplace. |
+| [reykjawwwik-platform](https://github.com/kamiljan11/reykjawwwik-platform) | Web-agency platform: pricing for 10 markets, lead-to-contract CRM, PDF contracts. |
 
 ## Stack
 
@@ -70,7 +68,6 @@ inside an existing senior engineering team, that is not the job I do well.
 
 ## Open to
 
-AI implementation and solutions engineering, automation and enablement work, advisory and senior
-contract roles. Reykjavík, remote-first, open to relocating for the right role.
+AI engineer, full-stack developer, AI automation and implementation engineer, AI solutions engineer. Reykjavík, remote-first, open to relocating for the right role.
 
 [kamiljan.com](https://kamiljan.com) · hello@kamiljan.com · [LinkedIn](https://linkedin.com/in/kamiljan11)
